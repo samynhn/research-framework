@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this architecture, please cite this repository."
+title: "Research Framework"
+type: software
+license: MIT
+repository-code: "https://github.com/samynhn/research-framework"
+authors:
+  - family-names: "samynhn"
+    website: "https://github.com/samynhn"

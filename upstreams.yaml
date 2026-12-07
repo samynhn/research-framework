@@ -1,0 +1,3 @@
+# Key entries by dev/ directory name. Record source URL, license, and import SHA.
+# The corresponding ref/ revision is stored in the root Git index.
+upstreams: {}

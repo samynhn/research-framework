@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="408" viewBox="0 0 1000 408"
+     role="img" aria-labelledby="title description">
+  <title id="title">Research Framework workflow</title>
+  <desc id="description">Keep original projects in ref, edit research copies in dev, define studies
+    in experiments, and record run evidence in results. Benchmarks, data, and artifacts
+    provide shared inputs. DVC stores large run outputs.</desc>
+  <rect x="1" y="1" width="998" height="406" rx="22" fill="#101c30" stroke="#3b5271"/>
+  <path d="M38 101h924" stroke="#263d5b"/>
+
+  <g font-family="Arial, sans-serif">
+    <text x="38" y="55" fill="#eff5ff" font-size="30" font-weight="700">Research workflow</text>
+    <text x="38" y="85" fill="#b9cae2" font-size="17">From original project code to reproducible results</text>
+    <rect x="819" y="33" width="143" height="32" rx="16" fill="#1b2f49" stroke="#3c577c"/>
+    <text x="890.5" y="54" text-anchor="middle" fill="#d8e7fc" font-size="14" font-weight="700">ONE GIT REPO</text>
+  </g>
+
+  <g fill="#16263d" stroke="#3c577c">
+    <rect x="38" y="116" width="210" height="132" rx="14"/>
+    <rect x="276" y="116" width="210" height="132" rx="14"/>
+    <rect x="514" y="116" width="210" height="132" rx="14"/>
+    <rect x="752" y="116" width="210" height="132" rx="14"/>
+    <rect x="276" y="290" width="448" height="78" rx="13"/>
+    <rect x="752" y="290" width="210" height="78" rx="13"/>
+  </g>
+  <g fill="none" stroke="#8da7cb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M249 181h23m-5-4 5 4-5 4"/>
+    <path d="M487 181h23m-5-4 5 4-5 4"/>
+    <path d="M725 181h23m-5-4 5 4-5 4"/>
+    <path d="M619 289V254" stroke-dasharray="4 4"/>
+    <path d="M857 249v36" stroke-dasharray="4 4"/>
+    <path d="M615 258l4-5 4 5"/>
+    <path d="M853 280l4 5 4-5"/>
+  </g>
+
+  <g font-family="monospace" font-size="21" font-weight="700" fill="#a7c8ff">
+    <text x="56" y="155">ref/</text>
+    <text x="294" y="155">dev/</text>
+    <text x="532" y="155">experiments/</text>
+    <text x="770" y="155" fill="#a3f4d3">results/</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#eff5ff">
+    <text x="56" y="191">Original project code</text>
+    <text x="294" y="191">Editable project code</text>
+    <text x="532" y="191">Controlled studies</text>
+    <text x="770" y="191">Run evidence</text>
+    <text x="294" y="323">Shared evaluation and inputs</text>
+    <text x="770" y="323" fill="#a3f4d3">DVC storage</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#b9cae2">
+    <text x="56" y="221">Read-only reference</text>
+    <text x="294" y="221">Edited in Git worktrees</text>
+    <text x="532" y="221">Specs, configs, launchers</text>
+    <text x="770" y="221">Manifests, metrics, reports</text>
+    <text x="294" y="348">benchmarks/ · data/ · artifacts/</text>
+    <text x="770" y="348">Large run outputs</text>
+  </g>
+</svg>
